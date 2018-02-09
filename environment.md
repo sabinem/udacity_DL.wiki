@@ -1,12 +1,11 @@
 # Environment
-You can think of an environment as a "little world".
+You can think of an Environment as a **"little world"**.
 
 ## States, Actions, Rewards
-- an environment consists of states, actions and rewards:
-- given a state and an action: their is a probability distribution for a next state and a reward that is received for changing into that state
+- an Environment consists of States, Actions and Rewards:
+- given a State and an Action: their is a probability distribution for a Next State and a Reward that is received for changing into that State
 
 ## Optional
 - a starting point
 - a goal
-
-##
+- an Episode
