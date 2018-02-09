@@ -1,3 +1,6 @@
+# Policy
+- a policy is something like an action plan for an agent in an environment
+
 ## deterministic policy
 - is a mapping from states to actions: `pi(state) = action`
 
