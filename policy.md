@@ -6,6 +6,7 @@
 ```
 Policy: States -> Actions
 Policy(State) = Action
+PI(S) = A
 ```
 
 ## stochastic policy
@@ -14,6 +15,9 @@ Policy(State) = Action
 ```
 Policy: States -> Distribution of Actions with probabilities
 Policy(State) = list(action: action_probability)
+PI(S) = [(A1, Prob_for_A1),
+         ...
+         (Ak, Prob_for_Ak)]
 ``` 
 
 ## Stochastic Policy includes Deterministic Policy
