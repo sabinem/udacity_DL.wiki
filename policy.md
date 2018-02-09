@@ -24,4 +24,4 @@ Policy(State) = list(action: action_probability)
 ## Evaluating a Policy with the Value Function
 ```
 ValueFunction for a Policy: State -> Expected Total Reward under a Policy
-```Value Function in each State is
+```
