@@ -6,6 +6,7 @@
 ```
 Policy: States -> Actions
 Policy(State) = Action
+
 PI(S) = A
 ```
 
@@ -15,6 +16,7 @@ PI(S) = A
 ```
 Policy: States -> Distribution of Actions with probabilities
 Policy(State) = list(action: action_probability)
+
 PI(S) = [(A1, Prob_for_A1),
          ...
          (Ak, Prob_for_Ak)]
@@ -26,4 +28,6 @@ PI(S) = [(A1, Prob_for_A1),
 ## Evaluating a Policy with the Value Function
 ```
 ValueFunction for a Policy: State -> Expected Total Reward under a Policy
+
+V_PI(S) = Expected_Return_floowing_PI
 ```
