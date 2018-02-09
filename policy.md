@@ -29,5 +29,5 @@ PI(S) = [(A1, Prob_for_A1),
 ```
 ValueFunction for a Policy: State -> Expected Total Reward under a Policy
 
-V_PI(S) = Expected_Return_floowing_PI
+V_PI(S) = Expected_Total_Return_following_PI
 ```
