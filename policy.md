@@ -4,6 +4,7 @@
 ## deterministic policy
 - is a mapping from states to actions: 
 ```
+pi : S  longrightarrow A
 Policy: States -> Actions
 Policy(State) = Action
 ```
