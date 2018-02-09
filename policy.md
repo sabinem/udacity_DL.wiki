@@ -20,3 +20,8 @@ Policy(State) = list(action: action_probability)
 
 ## Stochastic Policy includes Deterministic Policy
 - every deterministic policy can be expressed as stochstic policy: one action has probability 1, and the others have 0!
+
+## Evaluating a Policy with the Value Function
+```
+ValueFunction for a Policy: State -> Expected Total Reward under a Policy
+```Value Function in each State is
